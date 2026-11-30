@@ -18,16 +18,28 @@ a:focus-visible { outline: 3px solid #b0703f; outline-offset: 4px; }
 .site-header {
   min-height: 100px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
   border-bottom: 1px solid #dedfd6;
 }
 
 .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 23px; font-weight: bold; letter-spacing: -1px; text-decoration: none; }
 .brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #c8d8c6; font-family: Georgia, serif; font-size: 24px; }
+.brand-lens { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: #242927; }
+.brand-svg { display: block; flex-shrink: 0; }
+.brand-lockup { display: inline-flex; align-items: center; }
+.brand-word { font-family: "Trebuchet MS", Arial, sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.18em; line-height: 1; color: #242927; }
 nav a, .site-footer a { font-size: 14px; font-weight: bold; text-decoration: none; }
 nav a:hover, .site-footer a:hover, .text-link:hover { text-decoration: underline; }
 nav a span { margin-left: 8px; }
+.header-nav { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 22px; }
+.repo-badge { display: inline-flex; align-items: center; border: 1px solid #c8d8c6; border-radius: 4px; background: #edf2e9; color: #242927; font-size: 13px; font-weight: bold; line-height: 1; text-decoration: none; overflow: hidden; transition: border-color 160ms ease, background-color 160ms ease; }
+.repo-badge:hover { border-color: #7d9a80; background: #e3ecde; text-decoration: none; }
+.repo-badge span { margin-left: 0; }
+.repo-main { display: inline-flex; align-items: center; gap: 8px; padding: 8px 11px; color: #344c3b; }
+.repo-meta { padding: 8px 10px; border-left: 1px solid #c8d8c6; color: #596e5d; font-weight: normal; font-size: 12px; }
 
 .hero { padding: 120px 0 130px; }
 .eyebrow, .section-label { font-size: 11px; font-weight: bold; letter-spacing: .16em; }
@@ -37,8 +49,12 @@ h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; le
 h1 { margin: 25px 0; font-size: clamp(48px, 7vw, 96px); line-height: 1.05; }
 h1 em, .accent { color: #7d9a80; }
 .hero-copy { max-width: 530px; color: #626963; font-size: 18px; line-height: 1.7; }
-.button { display: inline-flex; align-items: center; gap: 30px; margin-top: 24px; padding: 17px 21px; border-radius: 4px; background: #344c3b; color: #fff; font-size: 14px; font-weight: bold; text-decoration: none; }
-.button:hover { background: #263a2d; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 24px; }
+.button, .button-outline { display: inline-flex; align-items: center; gap: 24px; padding: 17px 21px; border-radius: 4px; font-size: 14px; font-weight: bold; line-height: 1.2; text-decoration: none; transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease; }
+.button { border: 1px solid #344c3b; background: #344c3b; color: #fff; }
+.button:hover { background: #263a2d; border-color: #263a2d; }
+.button-outline { border: 1px solid #a6bda5; background: transparent; color: #344c3b; }
+.button-outline:hover { background: #edf2e9; border-color: #596e5d; }
 
 .intro { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; padding: 55px 0 75px; border-top: 1px solid #dedfd6; }
 .section-label { color: #78867a; }
